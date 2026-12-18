@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Ba – Data Analyst à Dakar</title>
+<meta name="description" content="Portfolio de Mohamed Ba, Data Analyst à Dakar : Business Intelligence, machine learning et IA.">
+<style>
+:root{--ink:#14263d;--text:#3a4757;--blue:#1f65a6;--line:#d9e1ea;--soft:#f3f6fa}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--text);background:#fff}
+a{color:var(--blue)}
+a:focus-visible{outline:3px solid #f0b429;outline-offset:3px}
+.w{max-width:1020px;margin:0 auto;padding:0 24px}
+header{background:var(--ink);color:#d3deea}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;padding:20px 0}
+nav b{color:#fff;margin-right:auto}
+nav a{color:#d3deea;text-decoration:none}
+nav a:hover{color:#fff;text-decoration:underline}
+.hero{padding:64px 0 76px;max-width:760px}
+h1{font-size:clamp(2.1rem,5.5vw,3.4rem);line-height:1.12;margin:0 0 20px;color:#fff;letter-spacing:-.02em;text-wrap:balance}
+.hero p{font-size:1.15rem;margin:0 0 30px}
+.btn{display:inline-block;padding:12px 22px;border-radius:6px;font-weight:600;text-decoration:none;margin:0 10px 10px 0;background:#f0b429;color:#14263d}
+.btn.alt{background:none;color:#fff;box-shadow:inset 0 0 0 1.5px #7f95ad}
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+h2{font-size:1.75rem;line-height:1.2;color:var(--ink);margin:0 0 28px;letter-spacing:-.01em}
+h3{font-size:1.25rem;line-height:1.3;color:var(--ink);margin:0 0 8px}
+p{margin:0 0 14px}
+.feat{background:var(--soft);border-radius:12px;padding:36px;display:grid;grid-template-columns:3fr 2fr;gap:36px;margin-bottom:24px}
+.feat dl{margin:0}
+dt{font-size:.92rem}
+dd{margin:0 0 14px;font-size:1.7rem;line-height:1.2;font-weight:700;color:var(--ink)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+article{border:1px solid var(--line);border-radius:12px;padding:28px;display:flex;flex-direction:column}
+figure{margin:0 0 18px}figure img{display:block;width:100%;height:240px;object-fit:contain;background:var(--soft);border-radius:8px}figcaption{font-size:.88rem;color:#5a6878;margin-top:6px}
+.feat figure.wide{grid-column:1/-1;margin:0}.feat figure.wide img{height:auto;background:#fff;box-shadow:0 1px 4px rgba(20,38,61,.15)}
+article p.l{margin:auto 0 0;padding-top:6px}
+.tools{font-size:.92rem;color:#5a6878}
+.row{display:grid;grid-template-columns:210px 1fr;gap:6px 28px;padding:14px 0;border-top:1px solid var(--line)}
+.row p{margin:0}
+.row b{color:var(--ink)}
+footer{background:var(--ink);color:#d3deea;padding:60px 0}
+footer h2{color:#fff;margin-bottom:14px}
+footer a:not(.btn){color:#fff}
+@media(max-width:720px){.feat,.grid,.row{grid-template-columns:1fr}.feat{padding:26px}.hero{padding:40px 0 56px}section{padding:48px 0}nav b{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<nav><b>Mohamed Ba</b><a href="#projets">Projets</a><a href="#experience">Expérience</a><a href="#certifications">Certifications</a><a href="#competences">Compétences</a><a href="#contact">Contact</a></nav>
+<div class="hero">
+<h1>Je transforme des données brutes en outils de décision.</h1>
+<p>Data Analyst à Dakar, Master 2 en Business Intelligence (UCAD). Entrepôts de données, tableaux de bord Power BI, modèles prédictifs en Python et, en ce moment, un chatbot pour la santé.</p>
+<a class="btn" href="#projets">Voir mes projets</a><a class="btn alt" href="https://github.com/mouhamedba99">Mon GitHub</a>
+</div></div></header>
+<main>
+<section id="projets"><div class="w">
+<h2>Projets</h2>
+<div class="feat">
+<div>
+<h3>RainPredict : prédire la pluie au Sénégal</h3>
+<p>Mon mémoire de Master, soutenu en mai 2026. Peut-on prévoir la pluie à partir de l'historique météo ? J'ai nettoyé les relevés de l'ANACIM de 1990 à 2024 pour Dakar, Saint-Louis et Thiès : les valeurs manquantes sont passées de 40 % à 8,7 %. Puis j'ai comparé 12 algorithmes.</p>
+<p>La régression logistique l'a emporté. Sur un test qui respecte l'ordre du temps, elle garde 88 % d'exactitude. L'application explique chaque prédiction, affiche une carte, des alertes, le risque d'inondation et des conseils agricoles.</p>
+<p class="tools">Python, Scikit-learn, SHAP, Streamlit, Folium</p>
+</div>
+<dl><dt>Exactitude</dt><dd>91 %</dd><dt>F1-score</dt><dd>89 %</dd><dt>Algorithmes comparés</dt><dd>12</dd><dt>Observations mensuelles</dt><dd>1 157</dd></dl>
+<figure class="wide"><a href="images/rainpredict-accueil.png"><img src="images/rainpredict-accueil.png" alt="Page d'accueil de RainPredict : exactitude 91,38 %, F1-score 89,01 %, ROC-AUC 94,57 %" loading="lazy"></a><figcaption>La page d'accueil de l'application</figcaption></figure>
+</div>
+<div class="grid">
+<article>
+<figure><a href="images/kws-flux-etl.png"><img src="images/kws-flux-etl.png" alt="Flux SSIS qui charge les tables commandes, clients, produits et paiements" loading="lazy"></a><figcaption>Le flux ETL dans SSIS</figcaption></figure>
+<h3>Entrepôt de données KWS</h3>
+<p>Les données de vente partaient d'une base Access. Je les ai fait passer par MySQL puis SQL Server, dans un <a href="images/kws-modele-etoile.png">modèle en étoile</a>, jusqu'à des tableaux de bord Power BI : chiffre d'affaires, meilleurs clients et produits, performance par zone.</p>
+<p class="tools">SQL Server, SSIS, MySQL, Power BI, DAX</p>
+<p class="l"><a href="https://github.com/mouhamedba99/kws_project">Voir le projet KWS</a></p>
+</article>
+<article>
+<figure><a href="images/voicedb-accueil.png"><img src="images/voicedb-accueil.png" alt="Page d'accueil de VoiceDB avec le bouton micro" loading="lazy"></a><figcaption>La page d'accueil de VoiceDB</figcaption></figure>
+<h3>VoiceDB, une base de données à la voix</h3>
+<p>Dire « Afficher tous les clients » plutôt qu'écrire du SQL. VoiceDB traduit la parole en requêtes paramétrées, corrige les erreurs de prononciation et demande confirmation avant de supprimer.</p>
+<p class="tools">Python, spaCy, NLTK, SpeechRecognition, SQLite, Flask</p>
+<p class="l"><a href="https://github.com/mouhamedba99/projet_nlp">Voir VoiceDB</a></p>
+</article>
+<article>
+<figure><a href="images/vanad-temps-service.png"><img src="images/vanad-temps-service.png" alt="Nuage de points : le temps de service moyen baisse légèrement quand un agent traite plus d'appels" loading="lazy"></a><figcaption>Plus un agent traite d'appels, plus son temps moyen tend à baisser</figcaption></figure>
+<h3>VANAD, simuler un centre d'appels</h3>
+<p>Les différences entre agents changent-elles l'attente des clients ? J'ai simulé un centre de 312 agents, d'abord tous différents, puis tous identiques : 60 secondes d'attente moyenne contre 62, un écart faible.</p>
+<p class="tools">Java, R, analyse statistique</p>
+<p class="l"><a href="https://github.com/mouhamedba99/Vanad_project">Voir le projet VANAD</a></p>
+</article>
+<article>
+<figure><a href="images/etudiants-predictions.png"><img src="images/etudiants-predictions.png" alt="Nuage de points : notes prédites proches des notes réelles" loading="lazy"></a><figcaption>Notes réelles (axe horizontal) et notes prédites (axe vertical)</figcaption></figure>
+<h3>Prédire les résultats d'étudiants</h3>
+<p>Neuf modèles de régression comparés sur 1 000 élèves pour estimer une note de mathématiques. Les modèles linéaires simples ont battu les plus complexes, avec un R² de 0,88.</p>
+<p class="tools">Python, Scikit-learn, XGBoost, CatBoost, Flask</p>
+<p class="l"><a href="https://github.com/mouhamedba99/student-performance-predictor">Voir le projet étudiants</a></p>
+</article>
+</div></div></section>
+<section id="experience"><div class="w">
+<h2>Expérience et formation</h2>
+<div class="row"><p>Octobre – décembre 2026</p><p><b>Stage en intelligence artificielle, Waw Docteur</b><br>Développement en cours d'un chatbot pour orienter les patients et faciliter la prise de rendez-vous, au sein d'une plateforme de santé.</p></div>
+<div class="row"><p>Janvier – juillet 2025</p><p><b>Agent de production farine, Sedima (Rufisque)</b><br>Manipulation et contrôle des données de production sur le terrain : une vision concrète des besoins métier, utile pour piloter une activité par les données.</p></div>
+<div class="row"><p>2024 – 2025</p><p><b>Master 2, Business Intelligence</b><br>UCAD, Dakar</p></div>
+<div class="row"><p>2023 – 2024</p><p><b>Master 1, Systèmes d'Informations Répartis</b><br>UCAD, Dakar</p></div>
+<div class="row"><p>2022 – 2023</p><p><b>Licence, Génie Logiciel</b><br>UCAD, Dakar</p></div>
+</div></section>
+<section id="certifications"><div class="w">
+<h2>Certifications</h2>
+<div class="row"><p>Décembre 2026</p><p><b><a href="https://coursera.org/verify/professional-cert/ACPOPTFP1MBC">Google Data Analytics Professional Certificate</a></b><br>Google, Coursera. Neuf cours : tableurs, SQL, Tableau, Python et une étude de cas finale.</p></div>
+<div class="row"><p>Décembre 2026</p><p><b>Cours d'IA de Google</b><br>Google, Coursera. AI Fundamentals, AI for Data Analysis, <a href="https://www.credly.com/go/g2p1IBLN">AI for App Building</a>, AI for Research and Insights, AI for Brainstorming and Planning, AI for Content Creation.</p></div>
+<div class="row"><p>Février 2026</p><p><b>Data Analysis</b><br>FORCE-N, Université numérique Cheikh Hamidou Kane</p></div>
+<div class="row"><p>Octobre 2025</p><p><b>Data Science</b><br>Polytech-Data, Dakar</p></div>
+<div class="row"><p>Septembre 2025</p><p><b>Introduction à la cybersécurité</b><br>Cisco Networking Academy, UCAD</p></div>
+<div class="row"><p>Août 2025</p><p><b>Python Essentials 1</b><br>Cisco Networking Academy, UCAD</p></div>
+</div></section><section id="competences"><div class="w">
+<h2>Compétences</h2>
+<div class="row"><p><b>BI et visualisation</b></p><p>Power BI, Tableau, SSIS, SSAS, Talend, modélisation en étoile</p></div>
+<div class="row"><p><b>Data science</b></p><p>Python, R, Scikit-learn, TensorFlow/Keras, NLTK, Streamlit</p></div>
+<div class="row"><p><b>Bases de données</b></p><p>SQL, SQL Server, PostgreSQL, MySQL, MongoDB</p></div>
+<div class="row"><p><b>Big data et outils</b></p><p>Apache Spark, Docker, Git/GitHub, Jupyter</p></div>
+
+<div class="row"><p><b>Langues</b></p><p>Français (courant), anglais (intermédiaire)</p></div>
+</div></section>
+</main>
+<footer id="contact"><div class="w">
+<h2>Un poste ou un projet data ?</h2>
+<p>Écrivez-moi : <a href="mailto:mouhalilmo99@gmail.com">mouhalilmo99@gmail.com</a></p>
+<p>Keur Massar, Dakar, Sénégal. Code sur <a href="https://github.com/mouhamedba99">github.com/mouhamedba99</a></p>
+</div></footer>
+</body>
+</html>
