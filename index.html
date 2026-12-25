@@ -3,131 +3,259 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mohamed Ba – Data Analyst à Dakar</title>
-<meta name="description" content="Portfolio de Mohamed Ba, Data Analyst à Dakar : Business Intelligence, machine learning et IA.">
+<title>Mohamed Ba – Data Analyst et Data Scientist à Dakar</title>
+<meta name="description" content="Portfolio de Mohamed Ba, Data Analyst et Data Scientist à Dakar : Business Intelligence, machine learning et IA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rufina:wght@400;700&amp;family=Rubik:wght@400;500&amp;display=swap">
 <style>
-:root{--ink:#14263d;--text:#3a4757;--blue:#1f65a6;--line:#d9e1ea;--soft:#f3f6fa}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--text);background:#fff}
-a{color:var(--blue)}
-a:focus-visible{outline:3px solid #f0b429;outline-offset:3px}
-.w{max-width:1020px;margin:0 auto;padding:0 24px}
-header{background:var(--ink);color:#d3deea}
-nav{display:flex;flex-wrap:wrap;gap:8px 24px;padding:20px 0}
-nav b{color:#fff;margin-right:auto}
-nav a{color:#d3deea;text-decoration:none}
-nav a:hover{color:#fff;text-decoration:underline}
-.hero{padding:64px 0 76px;max-width:760px}
-h1{font-size:clamp(2.1rem,5.5vw,3.4rem);line-height:1.12;margin:0 0 20px;color:#fff;letter-spacing:-.02em;text-wrap:balance}
-.hero p{font-size:1.15rem;margin:0 0 30px}
-.btn{display:inline-block;padding:12px 22px;border-radius:6px;font-weight:600;text-decoration:none;margin:0 10px 10px 0;background:#f0b429;color:#14263d}
-.btn.alt{background:none;color:#fff;box-shadow:inset 0 0 0 1.5px #7f95ad}
-section{padding:64px 0;border-bottom:1px solid var(--line)}
-h2{font-size:1.75rem;line-height:1.2;color:var(--ink);margin:0 0 28px;letter-spacing:-.01em}
-h3{font-size:1.25rem;line-height:1.3;color:var(--ink);margin:0 0 8px}
-p{margin:0 0 14px}
-.feat{background:var(--soft);border-radius:12px;padding:36px;display:grid;grid-template-columns:3fr 2fr;gap:36px;margin-bottom:24px}
-.feat dl{margin:0}
-dt{font-size:.92rem}
-dd{margin:0 0 14px;font-size:1.7rem;line-height:1.2;font-weight:700;color:var(--ink)}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-article{border:1px solid var(--line);border-radius:12px;padding:28px;display:flex;flex-direction:column}
-figure{margin:0 0 18px}figure img{display:block;width:100%;height:240px;object-fit:contain;background:var(--soft);border-radius:8px}figcaption{font-size:.88rem;color:#5a6878;margin-top:6px}
-.feat figure.wide{grid-column:1/-1;margin:0}.feat figure.wide img{height:auto;background:#fff;box-shadow:0 1px 4px rgba(20,38,61,.15)}
-article p.l{margin:auto 0 0;padding-top:6px}
-.tools{font-size:.92rem;color:#5a6878}
-.row{display:grid;grid-template-columns:210px 1fr;gap:6px 28px;padding:14px 0;border-top:1px solid var(--line)}
-.row p{margin:0}
-.row b{color:var(--ink)}
-footer{background:var(--ink);color:#d3deea;padding:60px 0}
-footer h2{color:#fff;margin-bottom:14px}
-footer a:not(.btn){color:#fff}
-@media(max-width:720px){.feat,.grid,.row{grid-template-columns:1fr}.feat{padding:26px}.hero{padding:40px 0 56px}section{padding:48px 0}nav b{width:100%}}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1030);--alt:light-dark(#f9f9ff,#0e1438);--card:light-dark(#fff,#131a45);--hero:light-dark(#eef0f5,#0e1438);--ink:light-dark(#000a2d,#fff);--text:light-dark(#10285d,#e6e9f5);--mut:light-dark(#57667e,#a8b1d6);--line:light-dark(#e1ebf7,#252d63);--pri:light-dark(#1f2b7b,#b7c0f0);--chip:light-dark(#eef0fa,#1c2459);--acc:light-dark(#cc3d33,#ff7a6e);--on:light-dark(#fff,#0b1030);--soft:light-dark(#fff4f4,#2b1c46);--wave:light-dark(#fff,#1b2350);--serif:Rufina,Georgia,"Times New Roman",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Rubik,"Segoe UI",system-ui,Arial,sans-serif;overflow-x:clip}
+a{color:var(--acc)}img{max-width:100%}p{margin:0 0 16px}ul{margin:0}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+h1,h2,h3,h4{font-family:var(--serif);color:var(--ink);line-height:1.25;margin:0;text-wrap:balance}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .w{display:flex;align-items:center;gap:20px;min-height:72px}
+.brand{display:flex;align-items:center;gap:11px;font:700 1.05rem var(--serif);letter-spacing:.05em;text-transform:uppercase;color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand i{font-style:normal;letter-spacing:0;background:var(--acc);color:var(--on);border-radius:5px;width:38px;height:38px;display:grid;place-items:center}
+.top nav{display:flex;gap:2px;margin:0 auto}
+.top nav a{color:var(--ink);text-decoration:none;font-weight:500;font-size:.95rem;padding:11px}
+.top nav a:hover,.top nav a.on{color:var(--acc)}
+.ic{min-width:44px;height:44px;border:1px solid var(--line);border-radius:6px;background:none;color:var(--ink);font:500 .92rem Rubik,sans-serif;cursor:pointer;padding:0 10px;display:inline-grid;place-items:center}
+#menu{display:none}
+.hero{background:var(--hero);position:relative;overflow:hidden}
+.waves{position:absolute;left:0;bottom:0;width:100%;height:300px;fill:none;stroke:var(--wave);stroke-width:1.3}
+.hero .w{position:relative;display:grid;grid-template-columns:1.35fr 1fr;gap:64px;align-items:center;padding-top:84px;padding-bottom:92px}
+.badge{display:inline-flex;align-items:center;gap:9px;background:var(--soft);color:var(--acc);border-radius:99px;padding:7px 15px;font-weight:500;font-size:.92rem;margin-bottom:22px}
+.badge::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 25%,transparent)}
+.hello{color:var(--acc);text-transform:uppercase;letter-spacing:.09em;font-size:.92rem}
+.hero h1{font-size:clamp(2.7rem,6.4vw,4.3rem);line-height:1.1;margin:4px 0 6px}
+.role{font:400 clamp(1.35rem,2.6vw,1.75rem)/1.3 var(--serif);color:var(--pri)}
+.pitch{font-size:1.08rem;max-width:52ch}
+.facts{background:var(--card);border-left:3px solid var(--acc);border-radius:6px;padding:15px 20px;margin:24px 0 28px;max-width:530px}
+.facts b{font-weight:500;color:var(--ink)}.facts em{font-style:normal;font-weight:500;color:var(--acc)}
+.facts div{display:flex;flex-wrap:wrap;gap:4px 26px}.facts p{margin:6px 0 0;font-size:.92rem;color:var(--mut)}
+.btn{display:inline-flex;vertical-align:top;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 24px;border-radius:6px;border:1px solid var(--acc);background:var(--acc);color:var(--on);font:500 1rem Rubik,sans-serif;text-decoration:none;margin:0 10px 12px 0;cursor:pointer}
+.btn.alt{background:none;color:var(--ink);border-color:light-dark(#d9c0c0,#3a4278)}
+.soc{display:flex;gap:9px;margin-top:8px}.soc a{width:46px;height:46px;display:grid;place-items:center;background:var(--card);border-radius:6px;color:var(--pri)}
+.photo{margin:0 14px 14px 0;justify-self:end;max-width:350px;width:100%;position:relative}
+.photo::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:2px solid var(--acc);border-radius:6px}
+.photo img{position:relative;display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:6px}
+.s{padding:92px 0}.s.alt{background:var(--alt)}
+.h{display:flex;align-items:center;gap:14px;margin-bottom:24px}
+.h::after{content:"";flex:1;max-width:300px;height:1px;background:var(--line)}
+.h span{color:var(--acc);font-weight:500}.h h2{font-size:clamp(2rem,4.4vw,2.9rem)}
+.lead{max-width:64ch;margin-bottom:28px;color:var(--mut)}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:64px;margin-top:8px}
+.about p{font-size:1.05rem}.about p:first-child::first-letter{font:700 3.5rem/.82 var(--serif);float:left;padding:6px 10px 0 0;color:var(--pri)}
+.lab{display:flex;align-items:center;gap:9px;font:500 .88rem Rubik,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--mut);margin:0 0 13px}.lab svg{width:19px;height:19px;color:var(--acc)}
+.about .lab:not(:first-child){margin-top:28px}
+.edu{list-style:none;padding:0 0 0 18px;border-left:2px solid var(--line)}
+.edu li{margin-bottom:13px;line-height:1.5;font-size:.96rem}.edu b{display:block;font-weight:500;color:var(--ink)}.edu small,.lang small{font-size:.92rem;color:var(--mut);display:block}
+.lang{display:flex;gap:44px;list-style:none;padding:0}.lang b{font-weight:500;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:7px;list-style:none;padding:0}
+.chips li{background:var(--chip);color:var(--pri);border-radius:5px;padding:4px 10px;font-size:.88rem;font-weight:500}
+.chips.o li{background:none;border:1px solid var(--line);border-radius:99px;color:var(--text);font-weight:400;padding:5px 13px}
+.sub{font-size:1.7rem;margin:68px 0 24px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;list-style:none;margin:0;padding:0}
+.steps li,.hob li{position:relative;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:32px 20px 28px;text-align:center}
+.steps li:not(:last-child)::after{content:"";position:absolute;right:-17px;top:50%;width:8px;height:8px;border:solid var(--acc);border-width:2px 2px 0 0;transform:rotate(45deg)}
+.steps small{position:absolute;top:12px;right:14px;font-size:.88rem;font-weight:500;color:var(--pri)}
+.rd{width:70px;height:70px;border-radius:50%;background:var(--soft);color:var(--acc);display:grid;place-items:center;margin:0 auto 16px}.rd svg{width:29px;height:29px}
+.steps h4,.hob h4{font-size:1.2rem;margin-bottom:8px}.steps p,.hob p{margin:0;font-size:.96rem;color:var(--mut)}
+.hob{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;list-style:none;margin:0;padding:0}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+#cards{grid-template-columns:1fr 1fr}#cards .p>img{height:250px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:26px}
+.box h3{display:flex;align-items:center;gap:13px;font-size:1.22rem;margin-bottom:16px}
+.box h3 .rd{width:44px;height:44px;margin:0}.box h3 .rd svg{width:21px;height:21px}
+.tabs{display:flex;flex-wrap:wrap;gap:0 6px;margin-bottom:30px;border-bottom:1px solid var(--line)}
+.tabs button{min-height:46px;padding:0 15px;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;background:none;color:var(--ink);font:500 .97rem Rubik,sans-serif;cursor:pointer}
+.tabs button[aria-pressed=true]{color:var(--acc);border-color:var(--acc)}
+.p{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.p[hidden],[hidden]{display:none}
+.p>img{width:100%;height:200px;object-fit:cover;object-position:top;background:#fff;border-bottom:1px solid var(--line)}
+.p>img.fit{object-fit:contain;object-position:center;padding:8px}
+.p>div{padding:22px 24px 20px;display:flex;flex-direction:column;flex:1}
+.kind{font-size:.86rem;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--acc);margin:0 0 8px}
+.p h3{font-size:1.3rem;margin-bottom:10px}.p p:not(.kind){color:var(--mut)}.p .chips{margin-bottom:16px}
+.act{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);display:flex;align-items:center;gap:22px}
+.act button,.act a{min-height:44px;display:inline-flex;align-items:center;border:0;background:none;padding:0;color:var(--acc);font:500 1rem Rubik,sans-serif;text-decoration:none;cursor:pointer}
+.act a{color:var(--pri)}.act :hover{text-decoration:underline}
+.x{flex:none}dialog{border:0;border-radius:8px;padding:0;width:min(780px,calc(100vw - 28px));max-height:88vh;background:var(--card);color:var(--text)}
+dialog::backdrop{background:#000a2dbb}
+.d{padding:28px 30px 30px}.d header{display:flex;gap:16px;align-items:start;justify-content:space-between}
+.d h3{font-size:1.6rem}.d h4{margin:20px 0 6px;font-size:1.15rem}.d ul:not(.chips){padding-left:20px}
+.d img{display:block;width:100%;border-radius:6px;border:1px solid var(--line);margin-top:14px;background:#fff}.d .chips{margin-top:20px}
+.xp{list-style:none;margin:30px 0 0;padding:0 0 0 32px;border-left:2px solid var(--acc)}
+.xp>li{position:relative;margin-bottom:26px}
+.xp>li::before{content:"";position:absolute;left:-41px;top:32px;width:14px;height:14px;border-radius:50%;background:var(--alt);border:2px solid var(--acc)}
+.xp h3{display:block;font-size:1.38rem;margin:0}.xp h3 span{color:var(--acc)}.xp .date{color:var(--mut);margin:5px 0 16px}
+.xp ul:not(.chips){margin:0 0 18px;padding-left:20px}.xp ul:not(.chips) li::marker{color:var(--acc)}
+.xp h4{font:500 .88rem Rubik,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--mut);margin-bottom:8px}
+.imp{background:var(--soft);border-radius:6px;padding:13px 17px}
+.cert{display:grid;grid-template-columns:1fr 1fr;gap:0 44px;list-style:none;margin:20px 0 0;padding:0}
+.cert li{padding:17px 0;border-top:1px solid var(--line);color:var(--mut)}.cert b{display:block;font-weight:500;color:var(--ink)}.cert a{color:var(--ink);text-decoration-color:var(--acc);text-underline-offset:4px}.cert a:hover{color:var(--acc)}
+.cg{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;margin-top:22px}
+.cg>div>h3{font-size:1.9rem;color:var(--acc);margin-bottom:12px}
+.cg ul{list-style:none;padding:0}.cg li a{display:inline-flex;align-items:center;gap:12px;padding:9px 0;font-weight:500;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}.cg li svg{color:var(--acc)}
+form.box{box-shadow:0 20px 40px -16px rgb(31 43 123/.18)}form .btn{width:100%;margin:0 0 10px}
+label{display:block;font-weight:500;color:var(--ink);margin-bottom:18px}
+input,textarea{display:block;width:100%;margin-top:7px;border:1px solid light-dark(#c3cee0,#3a4278);border-radius:5px;background:var(--bg);color:var(--ink);font:16px Rubik,sans-serif;padding:12px}
+.note{font-size:.9rem;color:var(--mut);margin:0}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mut)}footer p{margin:0}
+@media(max-width:1000px){#menu{display:inline-grid}.top nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 14px;flex-direction:column}.top nav.open{display:flex}.top .w{gap:10px}.brand{margin-right:auto}.g3{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.steps li::after{display:none}.hero .w{gap:40px}}
+@media(max-width:760px){.hero .w,.about,.cg,.cert{grid-template-columns:1fr}.about,.cg{gap:38px}.hero .w{padding-top:48px;padding-bottom:64px}.photo{justify-self:center;max-width:300px}.s{padding:62px 0}}
+@media(max-width:620px){#cards,.g3,.steps,.hob{grid-template-columns:1fr}.w{padding:0 18px}.d{padding:22px 18px}.tabs button{padding:0 10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
-<body>
-<header><div class="w">
-<nav><b>Mohamed Ba</b><a href="#projets">Projets</a><a href="#experience">Expérience</a><a href="#certifications">Certifications</a><a href="#competences">Compétences</a><a href="#contact">Contact</a></nav>
-<div class="hero">
-<h1>Je transforme des données brutes en outils de décision.</h1>
-<p>Data Analyst à Dakar, Master 2 en Business Intelligence (UCAD). Entrepôts de données, tableaux de bord Power BI, modèles prédictifs en Python et, en ce moment, un chatbot pour la santé.</p>
-<a class="btn" href="#projets">Voir mes projets</a><a class="btn alt" href="https://github.com/mouhamedba99">Mon GitHub</a>
-</div></div></header>
+<body id="top">
+<div class="top"><div class="w">
+<a class="brand" href="#top"><i>MB</i>Mohamed Ba</a>
+<nav id="nav" aria-label="Menu principal"><a href="#a-propos">À propos</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#experiences">Expériences</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></nav>
+<button class="ic" id="theme" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8 8 0 1 1 10 4a6.500 6.500 0 0 0 10 10z"/></svg></button>
+<button class="ic" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</div></div>
 <main>
-<section id="projets"><div class="w">
-<h2>Projets</h2>
-<div class="feat">
+<section class="hero"><svg class="waves" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 130C260 40 460 220 740 120S1220 50 1440 140"/><path d="M0 158C260 68 460 248 740 148S1220 78 1440 168"/><path d="M0 186C260 96 460 276 740 176S1220 106 1440 196"/><path d="M0 214C260 124 460 304 740 204S1220 134 1440 224"/><path d="M0 242C260 152 460 332 740 232S1220 162 1440 252"/><path d="M0 270C260 180 460 360 740 260S1220 190 1440 280"/></svg><div class="w">
 <div>
-<h3>RainPredict : prédire la pluie au Sénégal</h3>
-<p>Mon mémoire de Master, soutenu en mai 2026. Peut-on prévoir la pluie à partir de l'historique météo ? J'ai nettoyé les relevés de l'ANACIM de 1990 à 2024 pour Dakar, Saint-Louis et Thiès : les valeurs manquantes sont passées de 40 % à 8,7 %. Puis j'ai comparé 12 algorithmes.</p>
-<p>La régression logistique l'a emporté. Sur un test qui respecte l'ordre du temps, elle garde 88 % d'exactitude. L'application explique chaque prédiction, affiche une carte, des alertes, le risque d'inondation et des conseils agricoles.</p>
-<p class="tools">Python, Scikit-learn, SHAP, Streamlit, Folium</p>
+<div class="badge">En recherche d'un poste de Data Analyst ou Data Scientist</div>
+<div class="hello">Bienvenue, je suis</div>
+<h1>Mohamed Ba</h1>
+<p class="role">Data Analyst et Data Scientist</p>
+<p class="pitch">Je transforme des données brutes en outils de décision : flux ETL, entrepôts de données, tableaux de bord Power BI et modèles prédictifs en Python.</p>
+<div class="facts"><div><span><b>Poste :</b> <em>Data Analyst ou Data Scientist</em></span><span><b>Lieu :</b> <em>Dakar, Sénégal</em></span></div><p>En ce moment : stage en intelligence artificielle chez Waw Docteur</p></div>
+<a class="btn" href="#projets">Voir mes projets <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn alt" href="CV_Mohamed_Ba.pdf" download><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M4 20h16"/></svg> Télécharger mon CV</a>
+<div class="soc"><a href="https://github.com/mouhamedba99" aria-label="GitHub"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.500 1.500-4.500-2.200-6-2.700M15 21v-3.500c0-1 .1-1.400-.5-2 2.800-.3 5.500-1.400 5.500-6A4.600 4.600 0 0 0 18.700 6 4.200 4.200 0 0 0 18.600 3S17.500 2.600 15 4.300a12 12 0 0 0-6 0C6.500 2.600 5.400 3 5.400 3a4.200 4.200 0 0 0-.1 3A4.600 4.600 0 0 0 4 9.500c0 4.600 2.700 5.700 5.500 6-.6.6-.6 1.200-.5 2V21"/></svg></a><a href="mailto:mouhalilmo99@gmail.com" aria-label="E-mail"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a></div>
 </div>
-<dl><dt>Exactitude</dt><dd>91 %</dd><dt>F1-score</dt><dd>89 %</dd><dt>Algorithmes comparés</dt><dd>12</dd><dt>Observations mensuelles</dt><dd>1 157</dd></dl>
-<figure class="wide"><a href="images/rainpredict-accueil.png"><img src="images/rainpredict-accueil.png" alt="Page d'accueil de RainPredict : exactitude 91,38 %, F1-score 89,01 %, ROC-AUC 94,57 %" loading="lazy"></a><figcaption>La page d'accueil de l'application</figcaption></figure>
-</div>
-<div class="grid">
-<article>
-<figure><a href="images/kws-flux-etl.png"><img src="images/kws-flux-etl.png" alt="Flux SSIS qui charge les tables commandes, clients, produits et paiements" loading="lazy"></a><figcaption>Le flux ETL dans SSIS</figcaption></figure>
-<h3>Entrepôt de données KWS</h3>
-<p>Les données de vente partaient d'une base Access. Je les ai fait passer par MySQL puis SQL Server, dans un <a href="images/kws-modele-etoile.png">modèle en étoile</a>, jusqu'à des tableaux de bord Power BI : chiffre d'affaires, meilleurs clients et produits, performance par zone.</p>
-<p class="tools">SQL Server, SSIS, MySQL, Power BI, DAX</p>
-<p class="l"><a href="https://github.com/mouhamedba99/kws_project">Voir le projet KWS</a></p>
-</article>
-<article>
-<figure><a href="images/voicedb-accueil.png"><img src="images/voicedb-accueil.png" alt="Page d'accueil de VoiceDB avec le bouton micro" loading="lazy"></a><figcaption>La page d'accueil de VoiceDB</figcaption></figure>
-<h3>VoiceDB, une base de données à la voix</h3>
-<p>Dire « Afficher tous les clients » plutôt qu'écrire du SQL. VoiceDB traduit la parole en requêtes paramétrées, corrige les erreurs de prononciation et demande confirmation avant de supprimer.</p>
-<p class="tools">Python, spaCy, NLTK, SpeechRecognition, SQLite, Flask</p>
-<p class="l"><a href="https://github.com/mouhamedba99/projet_nlp">Voir VoiceDB</a></p>
-</article>
-<article>
-<figure><a href="images/vanad-temps-service.png"><img src="images/vanad-temps-service.png" alt="Nuage de points : le temps de service moyen baisse légèrement quand un agent traite plus d'appels" loading="lazy"></a><figcaption>Plus un agent traite d'appels, plus son temps moyen tend à baisser</figcaption></figure>
-<h3>VANAD, simuler un centre d'appels</h3>
-<p>Les différences entre agents changent-elles l'attente des clients ? J'ai simulé un centre de 312 agents, d'abord tous différents, puis tous identiques : 60 secondes d'attente moyenne contre 62, un écart faible.</p>
-<p class="tools">Java, R, analyse statistique</p>
-<p class="l"><a href="https://github.com/mouhamedba99/Vanad_project">Voir le projet VANAD</a></p>
-</article>
-<article>
-<figure><a href="images/etudiants-predictions.png"><img src="images/etudiants-predictions.png" alt="Nuage de points : notes prédites proches des notes réelles" loading="lazy"></a><figcaption>Notes réelles (axe horizontal) et notes prédites (axe vertical)</figcaption></figure>
-<h3>Prédire les résultats d'étudiants</h3>
-<p>Neuf modèles de régression comparés sur 1 000 élèves pour estimer une note de mathématiques. Les modèles linéaires simples ont battu les plus complexes, avec un R² de 0,88.</p>
-<p class="tools">Python, Scikit-learn, XGBoost, CatBoost, Flask</p>
-<p class="l"><a href="https://github.com/mouhamedba99/student-performance-predictor">Voir le projet étudiants</a></p>
-</article>
-</div></div></section>
-<section id="experience"><div class="w">
-<h2>Expérience et formation</h2>
-<div class="row"><p>Octobre – décembre 2026</p><p><b>Stage en intelligence artificielle, Waw Docteur</b><br>Développement en cours d'un chatbot pour orienter les patients et faciliter la prise de rendez-vous, au sein d'une plateforme de santé.</p></div>
-<div class="row"><p>Janvier – juillet 2025</p><p><b>Agent de production farine, Sedima (Rufisque)</b><br>Manipulation et contrôle des données de production sur le terrain : une vision concrète des besoins métier, utile pour piloter une activité par les données.</p></div>
-<div class="row"><p>2024 – 2025</p><p><b>Master 2, Business Intelligence</b><br>UCAD, Dakar</p></div>
-<div class="row"><p>2023 – 2024</p><p><b>Master 1, Systèmes d'Informations Répartis</b><br>UCAD, Dakar</p></div>
-<div class="row"><p>2022 – 2023</p><p><b>Licence, Génie Logiciel</b><br>UCAD, Dakar</p></div>
+<div class="photo"><img src="images/mohamed-ba.webp" width="960" height="1280" alt="Mohamed Ba, souriant, son mémoire de Master à la main"></div>
 </div></section>
-<section id="certifications"><div class="w">
-<h2>Certifications</h2>
-<div class="row"><p>Décembre 2026</p><p><b><a href="https://coursera.org/verify/professional-cert/ACPOPTFP1MBC">Google Data Analytics Professional Certificate</a></b><br>Google, Coursera. Neuf cours : tableurs, SQL, Tableau, Python et une étude de cas finale.</p></div>
-<div class="row"><p>Décembre 2026</p><p><b>Cours d'IA de Google</b><br>Google, Coursera. AI Fundamentals, AI for Data Analysis, <a href="https://www.credly.com/go/g2p1IBLN">AI for App Building</a>, AI for Research and Insights, AI for Brainstorming and Planning, AI for Content Creation.</p></div>
-<div class="row"><p>Février 2026</p><p><b>Data Analysis</b><br>FORCE-N, Université numérique Cheikh Hamidou Kane</p></div>
-<div class="row"><p>Octobre 2025</p><p><b>Data Science</b><br>Polytech-Data, Dakar</p></div>
-<div class="row"><p>Septembre 2025</p><p><b>Introduction à la cybersécurité</b><br>Cisco Networking Academy, UCAD</p></div>
-<div class="row"><p>Août 2025</p><p><b>Python Essentials 1</b><br>Cisco Networking Academy, UCAD</p></div>
-</div></section><section id="competences"><div class="w">
-<h2>Compétences</h2>
-<div class="row"><p><b>BI et visualisation</b></p><p>Power BI, Tableau, SSIS, SSAS, Talend, modélisation en étoile</p></div>
-<div class="row"><p><b>Data science</b></p><p>Python, R, Scikit-learn, TensorFlow/Keras, NLTK, Streamlit</p></div>
-<div class="row"><p><b>Bases de données</b></p><p>SQL, SQL Server, PostgreSQL, MySQL, MongoDB</p></div>
-<div class="row"><p><b>Big data et outils</b></p><p>Apache Spark, Docker, Git/GitHub, Jupyter</p></div>
 
-<div class="row"><p><b>Langues</b></p><p>Français (courant), anglais (intermédiaire)</p></div>
+<section class="s" id="a-propos"><div class="w">
+<div class="h"><span>01</span><h2>À propos</h2></div>
+<div class="about"><div>
+<p>Titulaire d'un Master en Business Intelligence de l'Université Cheikh Anta Diop de Dakar (UCAD), j'ai soutenu en mai 2026 un mémoire sur la prédiction de la pluie au Sénégal par machine learning. Je poursuis aujourd'hui un stage en intelligence artificielle chez Waw Docteur, une plateforme de santé.</p>
+<p>Mon profil couvre toute la chaîne de la donnée : je construis des flux ETL et des entrepôts de données, je conçois des tableaux de bord Power BI, j'entraîne des modèles de machine learning et je les mets à disposition dans des applications web. Je peux ainsi échanger avec les équipes métier comme avec les équipes techniques.</p>
+<p>Ce qui me motive : une donnée utile et concrète, qui répond à de vrais besoins. Prévoir la pluie pour mieux conseiller les agriculteurs, ou aider un patient à prendre rendez-vous, c'est ce lien entre la technique et le terrain que je recherche.</p>
+</div><div>
+<h3 class="lab"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11.500V16c3 3 9 3 12 0v-4.500"/></svg>Formation</h3>
+<ul class="edu"><li><b>Master 2 Business Intelligence</b>Université Cheikh Anta Diop (UCAD)<small>2024 – 2025, Dakar</small></li><li><b>Master 1 Systèmes d'Informations Répartis</b>Université Cheikh Anta Diop (UCAD)<small>2023 – 2024, Dakar</small></li><li><b>Licence Génie Logiciel</b>Université Cheikh Anta Diop (UCAD)<small>2022 – 2023, Dakar</small></li></ul>
+<h3 class="lab"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.500 3v2c0 5-2 8-5 9M6 9c1 3 3 4.500 6 5.500M12 21l4.500-10L21 21M13.700 17.500h5.600"/></svg>Langues</h3>
+<ul class="lang"><li><b>Français</b><small>Courant</small></li><li><b>Anglais</b><small>Intermédiaire</small></li></ul>
+<h3 class="lab"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.500-7 8-7s8 3 8 7"/></svg>Soft skills</h3>
+<ul class="chips o"><li>Rigueur</li><li>Esprit d'analyse</li><li>Travail en équipe</li><li>Communication</li></ul>
+</div></div>
+<h3 class="sub">Un profil, toute la chaîne de la donnée</h3>
+<ol class="steps"><li><small>01</small><span class="rd"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M6.500 10v4.500a3 3 0 0 0 3 3H14"/></svg></span><h4>Intégration des données</h4><p>Collecter, nettoyer et charger : SSIS, Talend, SQL.</p></li><li><small>02</small><span class="rd"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16M9 16v-4M13.500 16V8M18 16v-6"/></svg></span><h4>Business Intelligence</h4><p>Rendre la donnée lisible : modèle en étoile, Power BI, DAX.</p></li><li><small>03</small><span class="rd"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="10" y="10" width="4" height="4"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></svg></span><h4>Machine learning</h4><p>Prédire et expliquer : Scikit‑learn, XGBoost, SHAP.</p></li><li><small>04</small><span class="rd"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.500h.01M10 6.500h.01"/></svg></span><h4>Applications</h4><p>Mettre le résultat entre les mains des utilisateurs : Streamlit, Flask.</p></li></ol>
+<!-- LOISIRS -->
 </div></section>
+
+<section class="s alt" id="projets"><div class="w">
+<div class="h"><span>02</span><h2>Projets</h2></div>
+<p class="lead">Ouvrez une fiche pour voir le contexte, la démarche et les résultats.</p>
+<div class="tabs" id="tabs"><button type="button" data-f="" aria-pressed="true">Tous</button><button type="button" data-f="ml" aria-pressed="false">Machine learning</button><button type="button" data-f="bi" aria-pressed="false">BI et entrepôt de données</button><button type="button" data-f="nlp" aria-pressed="false">Langage naturel</button><button type="button" data-f="stat" aria-pressed="false">Simulation et statistiques</button></div>
+<div class="g3" id="cards">
+<article class="p" data-c="ml"><img src="images/rainpredict-accueil.png" alt="Page d'accueil de RainPredict" loading="lazy"><div><p class="kind">Mémoire de Master, 2026</p><h3>RainPredict : prédire la pluie au Sénégal</h3><p>12 algorithmes comparés sur 34 ans de relevés météo, et une application qui explique chaque prédiction.</p><ul class="chips"><li>Python</li><li>Scikit-learn</li><li>SHAP</li><li>Streamlit</li></ul><div class="act"><button type="button" data-d="d1">Détails</button></div></div></article>
+<article class="p" data-c="bi"><img src="images/kws-flux-etl.png" class="fit" alt="Flux ETL du projet KWS dans SSIS" loading="lazy"><div><p class="kind">Entrepôt de données et BI</p><h3>Data Warehouse KWS : analyse des ventes</h3><p>D'une base Access à des tableaux de bord Power BI, en passant par un entrepôt en étoile.</p><ul class="chips"><li>SQL Server</li><li>SSIS</li><li>Power BI</li><li>DAX</li></ul><div class="act"><button type="button" data-d="d2">Détails</button><a href="https://github.com/mouhamedba99/kws_project">Code</a></div></div></article>
+<article class="p" data-c="nlp"><img src="images/voicedb-accueil.png" alt="Page d'accueil de VoiceDB" loading="lazy"><div><p class="kind">Traitement du langage naturel</p><h3>VoiceDB : une base de données à la voix</h3><p>Dire « Afficher tous les clients » plutôt qu'écrire du SQL.</p><ul class="chips"><li>Python</li><li>spaCy</li><li>NLTK</li><li>Flask</li></ul><div class="act"><button type="button" data-d="d3">Détails</button><a href="https://github.com/mouhamedba99/projet_nlp">Code</a></div></div></article>
+<article class="p" data-c="stat"><img src="images/vanad-temps-service.png" class="fit" alt="Temps de service moyen selon le nombre d'appels traités" loading="lazy"><div><p class="kind">Simulation</p><h3>VANAD : simuler un centre d'appels</h3><p>Les différences entre agents changent-elles l'attente des clients ?</p><ul class="chips"><li>Java</li><li>R</li><li>Statistiques</li></ul><div class="act"><button type="button" data-d="d4">Détails</button><a href="https://github.com/mouhamedba99/Vanad_project">Code</a></div></div></article>
+</div>
+</div></section>
+
+<section class="s" id="competences"><div class="w">
+<div class="h"><span>03</span><h2>Compétences</h2></div>
+<p class="lead">Classées par domaine. Les projets montrent comment je les combine.</p>
+<div class="g3">
+<div class="box"><h3><span class="rd"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4"/></svg></span>Langages</h3><ul class="chips"><li>Python</li><li>SQL</li><li>R</li><li>Java</li><li>PHP</li></ul></div>
+<div class="box"><h3><span class="rd"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16M9 16v-4M13.500 16V8M18 16v-6"/></svg></span>Business Intelligence</h3><ul class="chips"><li>Power BI</li><li>Power Query</li><li>DAX</li><li>Tableau</li><li>SSAS</li></ul></div>
+<div class="box"><h3><span class="rd"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M6.500 10v4.500a3 3 0 0 0 3 3H14"/></svg></span>Intégration de données</h3><ul class="chips"><li>SSIS</li><li>Talend</li><li>Modélisation en étoile</li></ul></div>
+<div class="box"><h3><span class="rd"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="10" y="10" width="4" height="4"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></svg></span>Machine learning</h3><ul class="chips"><li>Scikit-learn</li><li>XGBoost</li><li>TensorFlow/Keras</li><li>SHAP</li><li>NLTK</li><li>spaCy</li></ul></div>
+<div class="box"><h3><span class="rd"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.700 3.600 3 8 3s8-1.300 8-3V6M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></svg></span>Bases de données</h3><ul class="chips"><li>SQL Server</li><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li></ul></div>
+<div class="box"><h3><span class="rd"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 7v10l8 4 8-4V7zM4 7l8 4 8-4M12 11v10"/></svg></span>Big data et outils</h3><ul class="chips"><li>Apache Spark</li><li>Docker</li><li>Git/GitHub</li><li>Streamlit</li><li>Flask</li><li>Jupyter</li></ul></div>
+</div>
+</div></section>
+
+<section class="s alt" id="experiences"><div class="w">
+<div class="h"><span>04</span><h2>Expériences</h2></div>
+<ol class="xp">
+<li class="box"><h3>Stagiaire en intelligence artificielle · <span>Waw Docteur</span></h3><p class="date">Oct. 2026 – déc. 2026</p><p>Waw Docteur est une plateforme de santé composée de 10 microservices.</p><h4>Missions</h4><ul><li>Développement, en cours, d'un chatbot pour orienter les patients et faciliter la prise de rendez-vous.</li><li>Contribution au service d'intelligence artificielle de la plateforme.</li></ul><ul class="chips"><li>Intelligence artificielle</li><li>Chatbot</li><li>Santé</li></ul></li>
+<li class="box"><h3>Agent de production · <span>Minoterie Sedima</span></h3><p class="date">Janv. 2025 – juil. 2025, Rufisque</p><h4>Missions</h4><ul><li>Manipulation et contrôle des données de production sur le terrain.</li><li>Compréhension concrète des besoins métier, utile pour piloter une activité par les données.</li></ul></li>
+<li class="box"><h3>Data Analyst junior · <span>Auchan</span></h3><p class="date">Oct. 2024 – déc. 2024, pôle Data &amp; Marketing</p><h4>Missions</h4><ul><li>Collecte et analyse des données clients issues des enquêtes de satisfaction et des ventes.</li><li>Création de tableaux de bord Power BI pour suivre les indicateurs de satisfaction.</li><li>Identification des leviers d'amélioration et propositions d'actions avec l'équipe marketing.</li></ul><p class="imp"><b>Impact :</b> +15 % de satisfaction client, mesuré avant et après les actions.</p><ul class="chips"><li>SQL</li><li>Python</li><li>Power BI</li></ul></li>
+<li class="box"><h3>Développeur web · <span>Polytech</span></h3><p class="date">Juil. 2022 – oct. 2022, pôle développement</p><h4>Missions</h4><ul><li>Développement d'une plateforme web centralisant plus de 300 ressources pédagogiques.</li><li>Conception de la base de données : ressources, catégories et utilisateurs.</li><li>Développement de la recherche et du classement des ressources.</li></ul><ul class="chips"><li>PHP</li><li>MySQL</li></ul></li>
+</ol>
+</div></section>
+
+<section class="s" id="certifications"><div class="w">
+<div class="h"><span>05</span><h2>Certifications</h2></div>
+<p class="lead">Cliquez sur une certification pour voir le certificat.</p>
+<ul class="cert">
+<li><b><a href="https://coursera.org/verify/professional-cert/ACPOPTFP1MBC" target="_blank" rel="noopener">Google Data Analytics Professional Certificate</a></b>Google, Coursera (9 cours), décembre 2026</li>
+<li><b><a href="https://www.credly.com/go/g2p1IBLN" target="_blank" rel="noopener">Google AI for App Building</a></b>Google, Coursera, décembre 2026</li>
+<li><b><a href="certificats/data-analysis-force-n.pdf" target="_blank" rel="noopener">Data Analysis</a></b>FORCE-N, Université numérique Cheikh Hamidou Kane, février 2026</li>
+<li><b><a href="certificats/data-science-polytech.pdf" target="_blank" rel="noopener">Data Science</a></b>Polytech-Data, Dakar, octobre 2025</li>
+<li><b><a href="certificats/python-essentials-1-cisco.pdf" target="_blank" rel="noopener">Python Essentials 1</a></b>Cisco Networking Academy, août 2025</li>
+</ul>
+</div></section>
+
+<section class="s alt" id="contact"><div class="w">
+<div class="h"><span>06</span><h2>Contact</h2></div>
+<div class="cg"><div>
+<h3>Travaillons ensemble</h3>
+<p>Un poste, un projet data ou une question ? Écrivez-moi.</p>
+<h4 class="lab">Ou directement</h4>
+<ul><li><a href="mailto:mouhalilmo99@gmail.com"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>mouhalilmo99@gmail.com</a></li><li><a href="https://github.com/mouhamedba99"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.500 1.500-4.500-2.200-6-2.700M15 21v-3.500c0-1 .1-1.400-.5-2 2.800-.3 5.500-1.400 5.500-6A4.600 4.600 0 0 0 18.700 6 4.200 4.200 0 0 0 18.600 3S17.500 2.600 15 4.300a12 12 0 0 0-6 0C6.500 2.600 5.400 3 5.400 3a4.200 4.200 0 0 0-.1 3A4.600 4.600 0 0 0 4 9.500c0 4.600 2.700 5.700 5.500 6-.6.6-.6 1.200-.5 2V21"/></svg>github.com/mouhamedba99</a></li><li><a href="CV_Mohamed_Ba.pdf" download><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M4 20h16"/></svg>Télécharger mon CV</a></li></ul>
+</div>
+<form class="box" id="form"><label for="nom">Nom<input id="nom" autocomplete="name" required></label><label for="msg">Message<textarea id="msg" rows="6" required></textarea></label><button class="btn" type="submit">Préparer l'e-mail</button><p class="note">Votre messagerie s'ouvre avec le message prêt à envoyer.</p></form>
+</div></div></section>
 </main>
-<footer id="contact"><div class="w">
-<h2>Un poste ou un projet data ?</h2>
-<p>Écrivez-moi : <a href="mailto:mouhalilmo99@gmail.com">mouhalilmo99@gmail.com</a></p>
-<p>Keur Massar, Dakar, Sénégal. Code sur <a href="https://github.com/mouhamedba99">github.com/mouhamedba99</a></p>
-</div></footer>
+<footer><div class="w"><p>Mohamed Ba, Data Analyst et Data Scientist. Keur Massar, Dakar, Sénégal.</p></div></footer>
+
+<dialog id="d1" aria-labelledby="t1"><div class="d"><header><h3 id="t1">RainPredict : prédire la pluie au Sénégal</h3><button class="ic x" type="button">Fermer</button></header>
+<h4>Contexte</h4><p>Peut-on prévoir la pluie à partir de l'historique météo ? Mon mémoire de Master y répond avec 1 157 relevés mensuels de l'ANACIM, de 1990 à 2024, pour Dakar, Saint-Louis et Thiès.</p>
+<h4>Démarche</h4><ul><li>Nettoyage en 20 étapes : les valeurs manquantes passent de 40 % à 8,7 %.</li><li>Comparaison de 12 algorithmes, des méthodes traditionnelles au gradient boosting.</li><li>Explication des prédictions avec SHAP.</li><li>Application Streamlit : prédiction, carte, alertes, risque d'inondation et conseils agricoles.</li></ul>
+<h4>Résultats</h4><p>La régression logistique l'emporte avec 91 % d'exactitude et un F1-score de 89 %. Sur un test qui respecte l'ordre du temps, elle garde 88 % d'exactitude.</p>
+<img src="images/rainpredict-prediction.png" alt="Écran de prédiction" loading="lazy"><img src="images/rainpredict-shap.png" alt="Graphique SHAP : influence de chaque variable sur la prédiction" loading="lazy">
+<ul class="chips"><li>Python</li><li>Scikit-learn</li><li>SHAP</li><li>Streamlit</li><li>Folium</li></ul></div></dialog>
+<dialog id="d2" aria-labelledby="t2"><div class="d"><header><h3 id="t2">Data Warehouse KWS : analyse des ventes</h3><button class="ic x" type="button">Fermer</button></header>
+<h4>Contexte</h4><p>Les données de vente étaient dans une base Access, peu adaptée à l'analyse.</p>
+<h4>Démarche</h4><ul><li>Transfert des données d'Access vers MySQL, puis SQL Server, avec SSIS.</li><li>Conception d'un entrepôt en étoile.</li><li>Création des tableaux de bord Power BI.</li></ul>
+<h4>Résultats</h4><p>Les tableaux de bord suivent le chiffre d'affaires, les meilleurs clients et produits, et la performance des employés et des zones.</p>
+<img src="images/kws-modele-etoile.png" alt="Modèle en étoile de l'entrepôt KWS" loading="lazy"><img src="images/kws-flux-etl.png" alt="Flux ETL dans SSIS" loading="lazy">
+<ul class="chips"><li>SQL Server</li><li>SSIS</li><li>MySQL</li><li>Power BI</li><li>Power Query</li><li>DAX</li></ul></div></dialog>
+<dialog id="d3" aria-labelledby="t3"><div class="d"><header><h3 id="t3">VoiceDB : une base de données à la voix</h3><button class="ic x" type="button">Fermer</button></header>
+<h4>Contexte</h4><p>Interroger une base demande de connaître SQL. VoiceDB permet de le faire en parlant français.</p>
+<h4>Démarche</h4><ul><li>Reconnaissance de la parole, puis traduction de la phrase en requête SQL.</li><li>Correction des erreurs de prononciation.</li><li>Requêtes paramétrées contre les injections SQL.</li></ul>
+<h4>Résultats</h4><p>Une application web utilisable sans connaissances techniques, qui demande confirmation à la voix avant toute suppression.</p>
+<img src="images/voicedb-accueil.png" alt="Page d'accueil de VoiceDB" loading="lazy">
+<ul class="chips"><li>Python</li><li>spaCy</li><li>NLTK</li><li>SpeechRecognition</li><li>SQLite</li><li>Flask</li></ul></div></dialog>
+<dialog id="d4" aria-labelledby="t4"><div class="d"><header><h3 id="t4">VANAD : simuler un centre d'appels</h3><button class="ic x" type="button">Fermer</button></header>
+<h4>Contexte</h4><p>Les agents d'un centre d'appels ne travaillent pas tous à la même vitesse. Faut-il en tenir compte pour prévoir l'attente des clients ?</p>
+<h4>Démarche</h4><ul><li>Simulation d'un centre de 312 agents, d'abord tous différents, puis tous identiques.</li><li>Comparaison des deux modèles avec les données réelles : temps d'attente et niveau de service.</li></ul>
+<h4>Résultats</h4><p>60 secondes d'attente moyenne contre 62 : l'écart entre les deux modèles est faible.</p>
+<img src="images/vanad-temps-service.png" alt="Temps de service moyen selon le nombre d'appels traités" loading="lazy">
+<ul class="chips"><li>Java</li><li>R</li><li>Analyse statistique</li></ul></div></dialog>
+
+<script>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],root=document.documentElement;
+const dark=()=>root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
+const lab=()=>$('#theme').setAttribute('aria-label',dark()?'Passer en mode clair':'Passer en mode sombre');lab();
+$('#theme').onclick=()=>{root.dataset.theme=dark()?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}lab()};
+const open=o=>{$('#nav').classList.toggle('open',o);$('#menu').setAttribute('aria-expanded',o)};
+$('#menu').onclick=()=>open(!$('#nav').classList.contains('open'));
+$('#nav').onclick=e=>{if(e.target.matches('a'))open(false)};
+$('#tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;$$('#tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));$$('#cards .p').forEach(p=>p.hidden=!!b.dataset.f&&p.dataset.c!==b.dataset.f)};
+$$('[data-d]').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.d).showModal());
+$$('dialog').forEach(d=>d.onclick=e=>{if(e.target===d||e.target.matches('.x'))d.close()});
+$('#form').onsubmit=e=>{e.preventDefault();location.href='mailto:mouhalilmo99@gmail.com?subject='+encodeURIComponent('Portfolio : message de '+$('#nom').value)+'&body='+encodeURIComponent($('#msg').value)};
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)$$('#nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+x.target.id))}),{rootMargin:'-35% 0px -60%'});
+$$('section[id]').forEach(s=>io.observe(s));
+}</script>
 </body>
 </html>
